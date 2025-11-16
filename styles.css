@@ -1,0 +1,77 @@
+body {
+    background: #1d0356;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.pokemon-img {
+    width: 120px;
+    height: 120px;
+    background: #111;
+    border-radius: 15px;
+    padding: 8px;
+    border: 2px solid #555;
+    object-fit: contain;
+    box-shadow: 0 0 10px #000;
+}
+
+.selector {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.columna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #333;
+    color: white;
+    text-transform: capitalize;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #ffcc00;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #000;
+}
+
+button:hover {
+    background: #ffdd33;
+    transform: scale(1.05);
+}
+
+#resultado {
+    margin-top: 30px;
+    font-size: 20px;
+    padding: 20px;
+    background: #111;
+    border-radius: 15px;
+    border: 2px solid #333;
+    width: 60%;
+    margin: auto;
+}
